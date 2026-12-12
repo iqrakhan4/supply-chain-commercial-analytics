@@ -1,0 +1,54 @@
+{
+  "source_rows_loaded": 1560540,
+  "source_tables": 11,
+  "orders": 99441,
+  "marketing_leads": 8000,
+  "dq_checks_passed": {
+    "p": 9,
+    "n": 9
+  },
+  "sql_analytical_queries": 7,
+  "delivery": {
+    "delivered_orders": 96470,
+    "late_rate": 0.0677,
+    "late_rate_under_100km": 0.0446,
+    "late_rate_2000km_plus": 0.1202,
+    "far_vs_near_ratio": 2.7,
+    "strongest_driver": "purchase_month",
+    "worst_10pct_sellers_share_of_orders": 0.061,
+    "worst_10pct_sellers_share_of_late": 0.15,
+    "routes_reported": 70
+  },
+  "trends": {
+    "yoy_orders_growth_pct": 137.3,
+    "yoy_revenue_growth_pct": 140.3,
+    "black_friday_uplift_pct": 173.1,
+    "peak_month": "2017-11"
+  },
+  "freight": {
+    "median_freight_to_value_by_region": {
+      "Central-West": 0.252,
+      "North": 0.357,
+      "Northeast": 0.315,
+      "South": 0.251,
+      "Southeast": 0.206
+    }
+  },
+  "simulated_ab_test": {
+    "orders_needed_per_arm": 1636,
+    "p_value": 0.0331
+  },
+  "channel_conversion_cramers_v": 0.13,
+  "reviews": {
+    "late_mean": 2.26,
+    "on_time_mean": 4.28,
+    "bad_review_odds_ratio": 16.0,
+    "bad_review_rate_late": 0.629,
+    "bad_review_rate_on_time": 0.095
+  },
+  "customers": {
+    "unique": 94989,
+    "repeat_rate": 0.0304
+  },
+  "pipeline_seconds": 12.0
+}

@@ -1,0 +1,481 @@
+{
+  "orders": 96470,
+  "overall_late_rate": 0.06773090079817559,
+  "drivers": {
+    "distance_band": {
+      "label": "Seller-to-customer distance",
+      "chi2": 541.9228755857388,
+      "p_value": 5.720712026859351e-116,
+      "dof": 4,
+      "cramers_v": 0.07513732786858028,
+      "bands": [
+        {
+          "distance_band": "<100 km",
+          "deliveries": 17877,
+          "late": 797,
+          "avg_delivery_days": 6.5097,
+          "late_rate": 0.0446,
+          "share_of_all_late": 0.1228
+        },
+        {
+          "distance_band": "100-500 km",
+          "deliveries": 37009,
+          "late": 2260,
+          "avg_delivery_days": 11.5143,
+          "late_rate": 0.0611,
+          "share_of_all_late": 0.3483
+        },
+        {
+          "distance_band": "500-1,000 km",
+          "deliveries": 25760,
+          "late": 1834,
+          "avg_delivery_days": 14.308,
+          "late_rate": 0.0712,
+          "share_of_all_late": 0.2826
+        },
+        {
+          "distance_band": "1,000-2,000 km",
+          "deliveries": 9728,
+          "late": 923,
+          "avg_delivery_days": 17.9513,
+          "late_rate": 0.0949,
+          "share_of_all_late": 0.1422
+        },
+        {
+          "distance_band": "2,000+ km",
+          "deliveries": 5616,
+          "late": 675,
+          "avg_delivery_days": 21.1666,
+          "late_rate": 0.1202,
+          "share_of_all_late": 0.104
+        }
+      ]
+    },
+    "promise_band": {
+      "label": "Promised delivery window",
+      "chi2": 333.26383451238985,
+      "p_value": 7.1950619711588294e-71,
+      "dof": 4,
+      "cramers_v": 0.058775719500335395,
+      "bands": [
+        {
+          "promise_band": "<10 days",
+          "deliveries": 3945,
+          "late": 413,
+          "avg_delivery_days": 4.7924,
+          "late_rate": 0.1047,
+          "share_of_all_late": 0.0632
+        },
+        {
+          "promise_band": "10-20 days",
+          "deliveries": 26719,
+          "late": 1599,
+          "avg_delivery_days": 8.2881,
+          "late_rate": 0.0598,
+          "share_of_all_late": 0.2447
+        },
+        {
+          "promise_band": "20-30 days",
+          "deliveries": 45934,
+          "late": 3537,
+          "avg_delivery_days": 13.5983,
+          "late_rate": 0.077,
+          "share_of_all_late": 0.5413
+        },
+        {
+          "promise_band": "30-40 days",
+          "deliveries": 16016,
+          "late": 898,
+          "avg_delivery_days": 17.0888,
+          "late_rate": 0.0561,
+          "share_of_all_late": 0.1374
+        },
+        {
+          "promise_band": "40+ days",
+          "deliveries": 3856,
+          "late": 87,
+          "avg_delivery_days": 18.8839,
+          "late_rate": 0.0226,
+          "share_of_all_late": 0.0133
+        }
+      ]
+    },
+    "same_state": {
+      "label": "Same state vs different state",
+      "chi2": 440.08786210048777,
+      "p_value": 1.035914812244135e-97,
+      "dof": 1,
+      "cramers_v": 0.06754194394583145,
+      "bands": [
+        {
+          "same_state": "Different state",
+          "deliveries": 61770,
+          "late": 4970,
+          "avg_delivery_days": 15.1492,
+          "late_rate": 0.0805,
+          "share_of_all_late": 0.7606
+        },
+        {
+          "same_state": "Same state",
+          "deliveries": 34700,
+          "late": 1564,
+          "avg_delivery_days": 7.9459,
+          "late_rate": 0.0451,
+          "share_of_all_late": 0.2394
+        }
+      ]
+    },
+    "seller_volume_band": {
+      "label": "Seller size",
+      "chi2": 7.730307448211607,
+      "p_value": 0.05192699796487384,
+      "dof": 3,
+      "cramers_v": 0.00895163249646299,
+      "bands": [
+        {
+          "seller_volume_band": "<30 orders",
+          "deliveries": 16548,
+          "late": 1106,
+          "avg_delivery_days": 11.9917,
+          "late_rate": 0.0668,
+          "share_of_all_late": 0.1693
+        },
+        {
+          "seller_volume_band": "30-100",
+          "deliveries": 22389,
+          "late": 1499,
+          "avg_delivery_days": 12.4803,
+          "late_rate": 0.067,
+          "share_of_all_late": 0.2294
+        },
+        {
+          "seller_volume_band": "100-500",
+          "deliveries": 34619,
+          "late": 2286,
+          "avg_delivery_days": 12.5348,
+          "late_rate": 0.066,
+          "share_of_all_late": 0.3499
+        },
+        {
+          "seller_volume_band": "500+",
+          "deliveries": 22914,
+          "late": 1643,
+          "avg_delivery_days": 13.0789,
+          "late_rate": 0.0717,
+          "share_of_all_late": 0.2515
+        }
+      ]
+    },
+    "customer_region": {
+      "label": "Customer region",
+      "chi2": 577.5752707391463,
+      "p_value": 1.1045957507272654e-123,
+      "dof": 4,
+      "cramers_v": 0.07737633514170936,
+      "bands": [
+        {
+          "customer_region": "Central-West",
+          "deliveries": 5624,
+          "late": 367,
+          "avg_delivery_days": 15.0178,
+          "late_rate": 0.0653,
+          "share_of_all_late": 0.0562
+        },
+        {
+          "customer_region": "North",
+          "deliveries": 1796,
+          "late": 154,
+          "avg_delivery_days": 22.5923,
+          "late_rate": 0.0857,
+          "share_of_all_late": 0.0236
+        },
+        {
+          "customer_region": "Northeast",
+          "deliveries": 9044,
+          "late": 1150,
+          "avg_delivery_days": 20.005,
+          "late_rate": 0.1272,
+          "share_of_all_late": 0.176
+        },
+        {
+          "customer_region": "South",
+          "deliveries": 13813,
+          "late": 815,
+          "avg_delivery_days": 14.0324,
+          "late_rate": 0.059,
+          "share_of_all_late": 0.1247
+        },
+        {
+          "customer_region": "Southeast",
+          "deliveries": 66193,
+          "late": 4048,
+          "avg_delivery_days": 10.7519,
+          "late_rate": 0.0612,
+          "share_of_all_late": 0.6195
+        }
+      ]
+    },
+    "weight_band": {
+      "label": "Product weight",
+      "chi2": 71.33157961343791,
+      "p_value": 2.2135560192396004e-15,
+      "dof": 3,
+      "cramers_v": 0.027194482533952413,
+      "bands": [
+        {
+          "weight_band": "<0.5 kg",
+          "deliveries": 40944,
+          "late": 2631,
+          "avg_delivery_days": 11.897,
+          "late_rate": 0.0643,
+          "share_of_all_late": 0.4027
+        },
+        {
+          "weight_band": "0.5-2 kg",
+          "deliveries": 33558,
+          "late": 2232,
+          "avg_delivery_days": 12.6404,
+          "late_rate": 0.0665,
+          "share_of_all_late": 0.3416
+        },
+        {
+          "weight_band": "2-10 kg",
+          "deliveries": 17482,
+          "late": 1238,
+          "avg_delivery_days": 13.2487,
+          "late_rate": 0.0708,
+          "share_of_all_late": 0.1895
+        },
+        {
+          "weight_band": "10+ kg",
+          "deliveries": 4470,
+          "late": 433,
+          "avg_delivery_days": 15.2988,
+          "late_rate": 0.0969,
+          "share_of_all_late": 0.0663
+        }
+      ]
+    },
+    "purchase_month": {
+      "label": "Purchase month",
+      "chi2": 3567.1954915579445,
+      "p_value": 0.0,
+      "dof": 19,
+      "cramers_v": 0.19256136133355276,
+      "bands": [
+        {
+          "purchase_month": "2017-01",
+          "deliveries": 750,
+          "late": 22,
+          "avg_delivery_days": 12.647,
+          "late_rate": 0.0293,
+          "share_of_all_late": 0.0034
+        },
+        {
+          "purchase_month": "2017-02",
+          "deliveries": 1653,
+          "late": 49,
+          "avg_delivery_days": 13.1688,
+          "late_rate": 0.0296,
+          "share_of_all_late": 0.0075
+        },
+        {
+          "purchase_month": "2017-03",
+          "deliveries": 2546,
+          "late": 116,
+          "avg_delivery_days": 12.9512,
+          "late_rate": 0.0456,
+          "share_of_all_late": 0.0178
+        },
+        {
+          "purchase_month": "2017-04",
+          "deliveries": 2303,
+          "late": 151,
+          "avg_delivery_days": 14.9179,
+          "late_rate": 0.0656,
+          "share_of_all_late": 0.0231
+        },
+        {
+          "purchase_month": "2017-05",
+          "deliveries": 3545,
+          "late": 106,
+          "avg_delivery_days": 11.3224,
+          "late_rate": 0.0299,
+          "share_of_all_late": 0.0162
+        },
+        {
+          "purchase_month": "2017-06",
+          "deliveries": 3135,
+          "late": 95,
+          "avg_delivery_days": 12.0116,
+          "late_rate": 0.0303,
+          "share_of_all_late": 0.0145
+        },
+        {
+          "purchase_month": "2017-07",
+          "deliveries": 3872,
+          "late": 108,
+          "avg_delivery_days": 11.5927,
+          "late_rate": 0.0279,
+          "share_of_all_late": 0.0165
+        },
+        {
+          "purchase_month": "2017-08",
+          "deliveries": 4193,
+          "late": 122,
+          "avg_delivery_days": 11.1471,
+          "late_rate": 0.0291,
+          "share_of_all_late": 0.0187
+        },
+        {
+          "purchase_month": "2017-09",
+          "deliveries": 4150,
+          "late": 182,
+          "avg_delivery_days": 11.851,
+          "late_rate": 0.0439,
+          "share_of_all_late": 0.0279
+        },
+        {
+          "purchase_month": "2017-10",
+          "deliveries": 4478,
+          "late": 187,
+          "avg_delivery_days": 11.8567,
+          "late_rate": 0.0418,
+          "share_of_all_late": 0.0286
+        },
+        {
+          "purchase_month": "2017-11",
+          "deliveries": 7288,
+          "late": 904,
+          "avg_delivery_days": 15.1611,
+          "late_rate": 0.124,
+          "share_of_all_late": 0.1384
+        },
+        {
+          "purchase_month": "2017-12",
+          "deliveries": 5513,
+          "late": 411,
+          "avg_delivery_days": 15.3949,
+          "late_rate": 0.0746,
+          "share_of_all_late": 0.0629
+        },
+        {
+          "purchase_month": "2018-01",
+          "deliveries": 7069,
+          "late": 403,
+          "avg_delivery_days": 14.0806,
+          "late_rate": 0.057,
+          "share_of_all_late": 0.0617
+        },
+        {
+          "purchase_month": "2018-02",
+          "deliveries": 6555,
+          "late": 926,
+          "avg_delivery_days": 16.9451,
+          "late_rate": 0.1413,
+          "share_of_all_late": 0.1418
+        },
+        {
+          "purchase_month": "2018-03",
+          "deliveries": 7003,
+          "late": 1328,
+          "avg_delivery_days": 16.3014,
+          "late_rate": 0.1896,
+          "share_of_all_late": 0.2033
+        },
+        {
+          "purchase_month": "2018-04",
+          "deliveries": 6798,
+          "late": 306,
+          "avg_delivery_days": 11.4992,
+          "late_rate": 0.045,
+          "share_of_all_late": 0.0469
+        },
+        {
+          "purchase_month": "2018-05",
+          "deliveries": 6749,
+          "late": 443,
+          "avg_delivery_days": 11.419,
+          "late_rate": 0.0656,
+          "share_of_all_late": 0.0678
+        },
+        {
+          "purchase_month": "2018-06",
+          "deliveries": 6096,
+          "late": 71,
+          "avg_delivery_days": 9.2392,
+          "late_rate": 0.0116,
+          "share_of_all_late": 0.0109
+        },
+        {
+          "purchase_month": "2018-07",
+          "deliveries": 6156,
+          "late": 208,
+          "avg_delivery_days": 8.9586,
+          "late_rate": 0.0338,
+          "share_of_all_late": 0.0318
+        },
+        {
+          "purchase_month": "2018-08",
+          "deliveries": 6351,
+          "late": 393,
+          "avg_delivery_days": 7.7328,
+          "late_rate": 0.0619,
+          "share_of_all_late": 0.0602
+        }
+      ]
+    }
+  },
+  "distance_late_ratio_far_vs_near": 2.695067264573991,
+  "correlations": {
+    "distance_km": {
+      "spearman_vs_delivery_days": 0.5420827335407532,
+      "spearman_vs_late": 0.06930659326909938,
+      "n": 95990
+    },
+    "promised_days": {
+      "spearman_vs_delivery_days": 0.522203615430189,
+      "spearman_vs_late": -0.022772300619747107,
+      "n": 96470
+    },
+    "freight_ratio": {
+      "spearman_vs_delivery_days": 0.12091693645978367,
+      "spearman_vs_late": 0.004241911305132,
+      "n": 96470
+    },
+    "weight_g": {
+      "spearman_vs_delivery_days": 0.09468870772716165,
+      "spearman_vs_late": 0.02058483652908773,
+      "n": 96454
+    },
+    "n_items": {
+      "spearman_vs_delivery_days": -0.025184229823704045,
+      "spearman_vs_late": -0.01966624602435747,
+      "n": 96470
+    },
+    "items_value": {
+      "spearman_vs_delivery_days": 0.1016910587743416,
+      "spearman_vs_late": 0.024048570753045603,
+      "n": 96470
+    }
+  },
+  "seller_concentration": {
+    "sellers_considered": 623,
+    "min_orders": 30,
+    "worst_10pct_sellers": 63,
+    "their_share_of_orders": 0.06103502274365539,
+    "their_share_of_late": 0.1502562225475842,
+    "their_late_rate": 0.1671757279576461,
+    "everyone_else_late_rate": 0.061455175973845484
+  },
+  "routes_100plus_orders": 70,
+  "drivers_ranked_by_effect": [
+    "purchase_month",
+    "customer_region",
+    "distance_band",
+    "same_state",
+    "promise_band",
+    "weight_band",
+    "seller_volume_band"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "late_vs_reviews": {
+    "n_late": 6534,
+    "n_on_time": 89936,
+    "mean_score_late": 2.2552800734618916,
+    "mean_score_on_time": 4.2794876356520195,
+    "difference": -2.024207562190128,
+    "ci95": [
+      -2.062522632068476,
+      -1.9842226750695
+    ],
+    "share_1_2_stars_late": 0.6287113559840832,
+    "share_1_2_stars_on_time": 0.09544565024017079,
+    "mann_whitney_p": 0.0,
+    "cliffs_delta": -0.638778305785124
+  },
+  "freight_by_region": {
+    "kruskal_h": 2775.5308630644968,
+    "p_value": 0.0,
+    "epsilon_squared": 0.02872856512251611,
+    "median_freight_ratio_by_region": {
+      "Central-West": 0.252,
+      "North": 0.357,
+      "Northeast": 0.315,
+      "South": 0.251,
+      "Southeast": 0.206
+    }
+  },
+  "channel_conversion": {
+    "chi2": 134.7104594508444,
+    "p_value": 2.9815415570005666e-25,
+    "dof": 8,
+    "cramers_v": 0.13029483286786966,
+    "conversion_by_channel": {
+      "unknown": 0.1665,
+      "paid_search": 0.123,
+      "organic_search": 0.118,
+      "direct_traffic": 0.1122,
+      "referral": 0.0845,
+      "social": 0.0556,
+      "display": 0.0508,
+      "email": 0.0304,
+      "other": 0.0267
+    },
+    "ci95_by_channel": {
+      "unknown": [
+        0.1455,
+        0.1892
+      ],
+      "paid_search": [
+        0.1072,
+        0.1401
+      ],
+      "organic_search": [
+        0.1051,
+        0.1319
+      ],
+      "direct_traffic": [
+        0.0859,
+        0.1432
+      ],
+      "referral": [
+        0.0549,
+        0.1231
+      ],
+      "social": [
+        0.0439,
+        0.0691
+      ],
+      "display": [
+        0.0189,
+        0.1074
+      ],
+      "email": [
+        0.0171,
+        0.0497
+      ],
+      "other": [
+        0.0073,
+        0.0669
+      ]
+    }
+  },
+  "bad_review_odds": {
+    "odds_ratio_late": 16.04789831193447,
+    "ci95": [
+      15.190698699016462,
+      16.95346904924548
+    ],
+    "bad_review_rate_late": 0.6287113559840832,
+    "bad_review_rate_on_time": 0.09544565024017079,
+    "chi2": 15156.486193590838,
+    "p_value": 0.0,
+    "n": 96470
+  },
+  "simulated_ab_test": {
+    "label": "SIMULATED experiment - assumptions, not observed data",
+    "base_late_rate_long_distance": 0.1201923076923077,
+    "assumed_relative_reduction": 0.25,
+    "control_late_rate": 0.12102689486552567,
+    "treatment_late_rate": 0.09718826405867971,
+    "difference": -0.023838630806845965,
+    "ci95": [
+      -0.045188828561932744,
+      -0.0024884330517591854
+    ],
+    "p_value": 0.03310798056780114,
+    "orders_needed_per_arm_80pct_power": 1636
+  }
+}

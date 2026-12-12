@@ -1,0 +1,62 @@
+{
+  "customers": 94989,
+  "repeat_customer_rate": 0.030392992872858963,
+  "avg_month1_retention": 0.004588624876511271,
+  "avg_month3_retention": 0.0021545114445106375,
+  "segments": [
+    {
+      "segment": "Lapsed high spenders",
+      "customers": 21053,
+      "avg_recency": 338.3755,
+      "avg_orders": 1.0,
+      "revenue": 6305623.03,
+      "revenue_share": 0.4006,
+      "customer_share": 0.2216
+    },
+    {
+      "segment": "New high spenders",
+      "customers": 14648,
+      "avg_recency": 93.6918,
+      "avg_orders": 1.0,
+      "revenue": 4439487.51,
+      "revenue_share": 0.2821,
+      "customer_share": 0.1542
+    },
+    {
+      "segment": "Lapsed low spenders",
+      "customers": 34294,
+      "avg_recency": 340.0741,
+      "avg_orders": 1.0,
+      "revenue": 2487875.81,
+      "revenue_share": 0.1581,
+      "customer_share": 0.361
+    },
+    {
+      "segment": "New low spenders",
+      "customers": 22107,
+      "avg_recency": 91.6562,
+      "avg_orders": 1.0,
+      "revenue": 1615783.0,
+      "revenue_share": 0.1027,
+      "customer_share": 0.2327
+    },
+    {
+      "segment": "Repeat buyers at risk",
+      "customers": 1646,
+      "avg_recency": 323.3961,
+      "avg_orders": 2.0826,
+      "revenue": 491619.35,
+      "revenue_share": 0.0312,
+      "customer_share": 0.0173
+    },
+    {
+      "segment": "Loyal - recent repeat buyers",
+      "customers": 1241,
+      "avg_recency": 90.9106,
+      "avg_orders": 2.1555,
+      "revenue": 398581.85,
+      "revenue_share": 0.0253,
+      "customer_share": 0.0131
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Tested with Python 3.13 and the versions in brackets. Python 3.11+ is required.
+pandas>=2.2          # (3.0.5)
+numpy>=1.26          # (2.5.3)
+scipy>=1.12          # (1.18.1)
+sqlalchemy>=2.0      # (2.1.10)
+psycopg2-binary>=2.9 # (2.9.13)
+streamlit>=1.35      # (1.68.0)
+matplotlib>=3.8      # (3.11.2)
+openpyxl>=3.1
+pyarrow>=15
+pytest>=8

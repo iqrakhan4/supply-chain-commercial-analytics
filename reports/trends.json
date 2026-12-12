@@ -1,0 +1,32 @@
+{
+  "yoy_jan_aug": {
+    "orders_2017": 22562,
+    "orders_2018": 53531,
+    "orders_growth_pct": 137.3,
+    "revenue_growth_pct": 140.3,
+    "aov_2017": 158.49,
+    "aov_2018": 160.55
+  },
+  "black_friday_2017": {
+    "week_orders": 2973,
+    "avg_previous_4_weeks": 1088.0,
+    "uplift_pct": 173.1
+  },
+  "weekday_share": {
+    "Mon": 0.1627,
+    "Tue": 0.1604,
+    "Wed": 0.1564,
+    "Thu": 0.1483,
+    "Fri": 0.142,
+    "Sat": 0.1095,
+    "Sun": 0.1206
+  },
+  "region_growth_pct": {
+    "Central-West": 153.5,
+    "Southeast": 148.8,
+    "South": 111.3,
+    "Northeast": 109.7,
+    "North": 64.4
+  },
+  "peak_month": "2017-11"
+}

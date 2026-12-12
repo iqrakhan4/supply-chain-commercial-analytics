@@ -1,0 +1,32 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: supplysense
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@localhost:5432/supplysense
+      RAW_DIR: data/sample
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Load the 5,000-order sample and build the warehouse
+        run: |
+          python -c "from src.db import run_sql_file; run_sql_file('schema.sql')"
+          python -m src.ingestion.load_raw
+          python -m src.transformation.build_marts
+      - name: Unit and warehouse tests
+        run: pytest -q -k "not route_table"

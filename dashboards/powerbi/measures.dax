@@ -1,0 +1,60 @@
+// SupplySense - DAX measures. Create a table called _Measures (Enter data, one blank column)
+// and add each measure below with "New measure". Table names match the PostgreSQL mart schema.
+
+// ---------- Volume and revenue ----------
+Orders = DISTINCTCOUNT ( fact_orders[order_id] )
+Revenue = SUM ( fact_orders[paid_value] )
+Item Value = SUM ( fact_orders[items_value] )
+Freight = SUM ( fact_orders[freight_value] )
+Freight % of Value = DIVIDE ( [Freight], [Item Value] )
+Avg Order Value = DIVIDE ( [Revenue], [Orders] )
+Cancel Rate =
+    DIVIDE (
+        CALCULATE ( [Orders], fact_orders[order_status] = "canceled" ),
+        [Orders]
+    )
+
+// ---------- Delivery SLA ----------
+Delivered Orders = COUNTROWS ( fact_deliveries )
+Late Orders = CALCULATE ( [Delivered Orders], fact_deliveries[is_late] = TRUE () )
+Late Rate = DIVIDE ( [Late Orders], [Delivered Orders] )
+On-Time Rate = 1 - [Late Rate]
+Avg Delivery Days = AVERAGE ( fact_deliveries[delivery_days] )
+Avg Promised Days = AVERAGE ( fact_deliveries[promised_days] )
+
+// ---------- Time intelligence (needs dim_date marked as date table, related on purchase_date) ----------
+Orders PM = CALCULATE ( [Orders], DATEADD ( dim_date[date_key], -1, MONTH ) )
+Orders MoM % = DIVIDE ( [Orders] - [Orders PM], [Orders PM] )
+Orders YTD = TOTALYTD ( [Orders], dim_date[date_key] )
+Revenue PY = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+Revenue YoY % = DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+On-Time Rate 3M Rolling =
+    CALCULATE (
+        [On-Time Rate],
+        DATESINPERIOD ( dim_date[date_key], MAX ( dim_date[date_key] ), -3, MONTH )
+    )
+
+// ---------- Reviews ----------
+Avg Review = AVERAGE ( fact_reviews[review_score] )
+Bad Review Rate = DIVIDE ( CALCULATE ( COUNTROWS ( fact_reviews ), fact_reviews[review_score] <= 2 ), COUNTROWS ( fact_reviews ) )
+
+// ---------- Delivery drivers ----------
+Late Rate 2000km+ = CALCULATE ( [Late Rate], fact_deliveries[distance_km] >= 2000 )
+Late Rate <100km = CALCULATE ( [Late Rate], fact_deliveries[distance_km] < 100 )
+Far vs Near Late Ratio = DIVIDE ( [Late Rate 2000km+], [Late Rate <100km] )
+Share of All Late =
+    DIVIDE ( [Late Orders], CALCULATE ( [Late Orders], ALLSELECTED ( fact_deliveries ) ) )
+Route Late Rate = AVERAGE ( agg_route_performance[late_rate] )
+
+// ---------- Trends ----------
+Orders PY = CALCULATE ( [Orders], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+Orders YoY % = DIVIDE ( [Orders] - [Orders PY], [Orders PY] )
+Orders 3M Avg =
+    DIVIDE ( CALCULATE ( [Orders], DATESINPERIOD ( dim_date[date_key], MAX ( dim_date[date_key] ), -3, MONTH ) ), 3 )
+
+// ---------- Sellers and marketing ----------
+Active Sellers = DISTINCTCOUNT ( fact_order_items[seller_id] )
+Leads = COUNTROWS ( fact_marketing_leads )
+Closed Deals = CALCULATE ( [Leads], fact_marketing_leads[is_won] = TRUE () )
+Lead Conversion % = DIVIDE ( [Closed Deals], [Leads] )
+Seller Revenue Rank = RANKX ( ALL ( dim_seller[seller_id] ), CALCULATE ( SUM ( fact_order_items[price] ) ),, DESC )
